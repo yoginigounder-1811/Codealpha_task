@@ -1,0 +1,23 @@
+# CodeAlpha Chatbot 🤖
+
+A simple **rule-based chatbot** built with Python. It responds to greetings, farewells, status questions, and other predefined inputs using `if-elif-else` statements. For unknown inputs, it provides random fallback responses.
+
+---
+
+## Features
+
+- Responds to **greetings** like `hello`, `hi`, `hey`, etc.
+- Handles **status checks** like `how are you`.
+- Responds to **farewells** like `bye`, `goodbye`, `see you`.
+- Provides information about the bot when asked its **name**.
+- Offers basic **help or options**.
+- Random **fallback responses** for inputs not recognized.
+
+---
+
+## Installation
+
+1. Make sure you have **Python 3.x** installed.
+2. Clone this repository:
+   ```bash
+   git clone https://github.com/your-username/your-repo-name.git
